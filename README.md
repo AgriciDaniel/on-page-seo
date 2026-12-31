@@ -1,5 +1,15 @@
 # On-Page SEO Analyzer
 
+<!-- partner:dataforseo start -->
+<p align="center">
+  <a href="https://l.dataforseo.com/4wk8EMo"><picture>
+    <source media="(max-width: 540px)" srcset=".github/partner/dataforseo-card-phone.svg" />
+    <img src=".github/partner/dataforseo-card.svg" width="1200" alt="DataForSEO, official SEO data partner, paid partnership. Live on-page data for On-Page SEO Analyzer. Pay as you go. Get API key." />
+  </picture></a><br />
+  <sub>Paid partnership with DataForSEO</sub>
+</p>
+<!-- partner:dataforseo end -->
+
 A comprehensive on-page SEO analysis tool that helps you audit and optimize your website's SEO performance. Analyze up to 500 pages at once with detailed insights on 74 SEO metrics.
 
 ![On-Page SEO Dashboard](docs/screenshot.png)
@@ -39,8 +49,8 @@ A comprehensive on-page SEO analysis tool that helps you audit and optimize your
 
 - Node.js 18+
 - npm or yarn
+- [DataForSEO Account](https://l.dataforseo.com/4wk8EMo) (paid partnership)
 - [Firecrawl API Key](https://firecrawl.dev)
-- [DataForSEO Account](https://dataforseo.com)
 
 ## Quick Start
 
